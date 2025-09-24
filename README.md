@@ -1,6 +1,6 @@
 # Binary-Classification-with-NN-on-the-Census-Income-Dataset-Completion-requirements
 ## AIM:
-    To build, train, and evaluate a deep learning model using PyTorch for tabular data that contains both categorical and continuous features, in order to classify income labels.
+To build, train, and evaluate a deep learning model using PyTorch for tabular data that contains both categorical and continuous features, in order to classify income labels.
 ## PROCEDURE:
 ### STEP 1:  
 Load the Census Income dataset (`income.csv`) into a Pandas DataFrame.
